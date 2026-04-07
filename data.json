@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "name": "Orient Classic",
+    "price": 4500000,
+    "image": "assets/images/watch1.png",
+    "tag": "NEW",
+    "sold_count": 150
+  },
+  {
+    "id": 2,
+    "name": "Casio Edifice",
+    "price": 3200000,
+    "image": "assets/images/watch2.png",
+    "tag": null,
+    "sold_count": 170
+  },
+  {
+    "id": 3,
+    "name": "Seiko Automatic",
+    "price": 7800000,
+    "image": "assets/images/watch3.png",
+    "tag": "SALE",
+    "sold_count": 150
+  },
+  {
+    "id": 4,
+    "name": "Tissot Luxury",
+    "price": 12500000,
+    "image": "assets/images/watch4.jpg",
+    "tag": null,
+    "sold_count": 190
+  },
+  {
+    "id": 5,
+    "name": "Casio LTP-V007G-9B",
+    "price": 1200000,
+    "image":"assets/images/watch5.jpg",
+    "tag": null,
+    "sold_count": 120
+  },
+  {
+    "id": 6,
+    "name": "Casio Men's GG-1000",
+    "price": 5000000,
+    "image":"assets/images/watch6.jpg",
+    "tag": "NEW",
+    "sold_count": 200
+  },
+  {
+    "id": 7,
+    "name": "Rolex GMT Master II",
+    "price": 1700000,
+    "image":"assets/images/watch7.jpg",
+    "tag":"NEW",
+    "sold_count": 15
+  },
+  {
+    "id": 8,
+    "name": "Rolex GMT Master II",
+    "price": 1500000,
+    "image":"assets/images/watch7.jpg",
+    "tag":"NEW",
+    "sold_count": 50
+  },
+  {
+    "id": 9,
+    "name": "Rolex GMT Master II",
+    "price": 2000000,
+    "image":"assets/images/watch7.jpg",
+    "tag":"NEW",
+    "sold_count": 201
+  },
+  {
+    "id": 10,
+    "name": "Rolex GMT Master II",
+    "price": 13000000,
+    "image":"assets/images/watch7.jpg",
+    "tag":"NEW",
+    "sold_count": 40
+  }
+
+]
