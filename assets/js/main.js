@@ -121,3 +121,13 @@ function openTab(evt, tabName) {
     document.getElementById(tabName).classList.add("active");
     evt.currentTarget.classList.add("active");
 }
+
+function changeQty(amount) {
+    const qtyInput = document.getElementById('product-qty');
+    let currentVal = parseInt(qtyInput.value);
+    let newVal = currentVal + amount;
+    if (newVal < 1) {
+        newVal = 1;
+    }
+    qtyInput.value = newVal;
+}

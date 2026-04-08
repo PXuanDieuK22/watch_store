@@ -19,8 +19,8 @@
                 </div>
                 <div class="thumb-list">
                     <img src="assets/images/watch1.png" class="thumb active" onclick="changeImg(this.src, this)">
-                    <img src="assets/images/watch1-side.jpg" class="thumb" onclick="changeImg(this.src, this)">
-                    <img src="assets/images/watch1-back.jpg" class="thumb" onclick="changeImg(this.src, this)">
+                    <img src="assets/images/watch2.png" class="thumb" onclick="changeImg(this.src, this)">
+                    <img src="assets/images/watch3.png" class="thumb" onclick="changeImg(this.src, this)">
                 </div>
             </div>
 
@@ -53,6 +53,15 @@
                             <button onclick="selectVariant(this)">Dây da</button> 
                             <button onclick="selectVariant(this)">Cao su</button> 
                             <button onclick="selectVariant(this)">Thép</button>
+                        </div>
+                    </div>
+
+                    <div class="opt-group quantity-section">
+                        <label>Số lượng:</label>
+                        <div class="luxury-quantity-input">
+                            <button type="button" class="qty-btn" onclick="changeQty(-1)">-</button>
+                            <input type="number" id="product-qty" value="1" min="1" readonly>
+                            <button type="button" class="qty-btn" onclick="changeQty(1)">+</button>
                         </div>
                     </div>
                 </div>
@@ -96,17 +105,16 @@
         <?php 
         // 1. Đọc lại file JSON nếu biến $data chưa tồn tại
         if (!isset($data) || empty($data)) {
-            $json_path = "data.json"; // Đảm bảo file data.json nằm đúng thư mục gốc
+            $json_path = "data.json"; 
             if (file_exists($json_path)) {
                 $data = json_decode(file_get_contents($json_path), true);
             } else {
-                $data = []; // Tạo mảng rỗng nếu không tìm thấy file
+                $data = []; 
             }
         }
 
         // 2. Kiểm tra xem $data có phải là mảng không trước khi cắt
         if (is_array($data) && count($data) > 0) {
-            // Lấy ra 3 sản phẩm (loại bỏ sản phẩm hiện tại nếu muốn, hoặc lấy 3 cái đầu)
             $related_items = array_slice($data, 0, 3); 
             
             foreach($related_items as $p): 
